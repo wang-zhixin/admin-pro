@@ -1,0 +1,153 @@
+{
+  "code": 200,
+  "data": [
+    {
+      "path": "/home/index",
+      "element": "/home/index",
+      "meta": {
+        "key": "home",
+        "icon": "HomeOutlined",
+        "title": "首页",
+        "isLink": "",
+        "isHide": false,
+        "isFull": false,
+        "isAffix": true
+      }
+    },
+    {
+      "path": "/list",
+      "redirect": "/list/useProTable",
+      "meta": {
+        "key": "list",
+        "icon": "TableOutlined",
+        "title": "列表页面",
+        "isLink": "",
+        "isHide": false,
+        "isFull": false,
+        "isAffix": false
+      },
+      "children": [
+        {
+          "path": "/list/useProTable",
+          "element": "/list/useProTable/index",
+          "meta": {
+            "key": "useProTable",
+            "icon": "AppstoreOutlined",
+            "title": "使用 ProTable",
+            "isLink": "",
+            "isHide": false,
+            "isFull": false,
+            "isAffix": false
+          }
+        },
+        {
+          "path": "/list/useEditTable",
+          "element": "/list/useEditTable/index",
+          "meta": {
+            "key": "useEditTable",
+            "icon": "AppstoreOutlined",
+            "title": "使用 EditTable",
+            "isLink": "",
+            "isHide": false,
+            "isFull": false,
+            "isAffix": false
+          }
+        },
+        {
+          "path": "/list/useDragTable",
+          "element": "/list/useDragTable/index",
+          "meta": {
+            "key": "useDragTable",
+            "icon": "AppstoreOutlined",
+            "title": "使用 DragTable",
+            "isLink": "",
+            "isHide": false,
+            "isFull": false,
+            "isAffix": false
+          }
+        },
+        {
+          "path": "/list/useProList",
+          "element": "/list/useProList/index",
+          "meta": {
+            "key": "ProList",
+            "icon": "AppstoreOutlined",
+            "title": "使用 ProList",
+            "isLink": "",
+            "isHide": false,
+            "isFull": false,
+            "isAffix": false
+          }
+        }
+      ]
+    },
+    {
+      "path": "/system",
+      "redirect": "/system/accountManage",
+      "meta": {
+        "key": "system",
+        "icon": "SettingOutlined",
+        "title": "系统管理",
+        "isLink": "",
+        "isHide": false,
+        "isFull": false,
+        "isAffix": false
+      },
+      "children": [
+        {
+          "path": "/system/accountManage",
+          "element": "/system/accountManage/index",
+          "meta": {
+            "key": "accountManage",
+            "icon": "AppstoreOutlined",
+            "title": "账号管理",
+            "isLink": "",
+            "isHide": false,
+            "isFull": false,
+            "isAffix": false
+          }
+        },
+        {
+          "path": "/system/roleManage",
+          "element": "/system/roleManage/index",
+          "meta": {
+            "key": "roleManage",
+            "icon": "AppstoreOutlined",
+            "title": "角色管理",
+            "isLink": "",
+            "isHide": false,
+            "isFull": false,
+            "isAffix": false
+          }
+        },
+        {
+          "path": "/system/menuMange",
+          "element": "/system/menuMange/index",
+          "meta": {
+            "key": "menuMange",
+            "icon": "AppstoreOutlined",
+            "title": "菜单管理",
+            "isLink": "",
+            "isHide": false,
+            "isFull": false,
+            "isAffix": false
+          }
+        }
+      ]
+    },
+    {
+      "path": "/noLayout/index",
+      "element": "/noLayout/index",
+      "meta": {
+        "key": "noLayout",
+        "icon": "SelectOutlined",
+        "title": "No Layout",
+        "isLink": "",
+        "isHide": true,
+        "isFull": true,
+        "isAffix": false
+      }
+    }
+  ],
+  "msg": "成功"
+}
